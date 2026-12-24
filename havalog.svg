@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" fill="none">
+<defs>
+ <radialGradient id="sun" cx=".33" cy=".18" r=".8"><stop stop-color="#fff8aa"/><stop offset=".52" stop-color="#ffd052"/><stop offset="1" stop-color="#ff9e18"/></radialGradient>
+ <radialGradient id="cloud" cx=".38" cy=".19" r=".86"><stop stop-color="#fff"/><stop offset=".52" stop-color="#f6fbff"/><stop offset=".86" stop-color="#cfdeff"/><stop offset="1" stop-color="#acc3ff"/></radialGradient>
+ <filter id="sh" x="-60%" y="-60%" width="220%" height="230%"><feDropShadow dx="-2" dy="14" stdDeviation="13" flood-color="#2554d8" flood-opacity=".32"/></filter>
+</defs>
+<g transform="translate(339 117)">
+  <path d="M0-85v-16M60-60l13-13M85 0h16M60 60l12 12M-60-60l-13-13" stroke="#ffb229" stroke-width="8" stroke-linecap="round"/>
+  <circle r="69" fill="url(#sun)" stroke="#ffed9e" stroke-width="2"/>
+</g>
+<path d="M191 245a52 52 0 0 1 -5-104 78 78 0 0 1 151 10 47 47 0 1 1 10 94Z" fill="url(#cloud)" stroke="white" stroke-width="2" filter="url(#sh)"/>
+<g stroke="#3367fa" stroke-width="4" stroke-linecap="round">
+ <path d="M41 165h65a14 14 0 1 0-14-14M67 182h63M337 225h97a18 18 0 1 0-17-18M372 244h103M318 262h83a13 13 0 1 1-13 13"/>
+ <path d="M136 76h20m-10-10v20M454 130h14m-7-7v14"/>
+</g>
+<g fill="#628aff"><path d="M201 266q0 17 16 18-16 1-16 18-2-17-17-18 15-1 17-18"/><circle cx="115" cy="234" r="4"/><circle cx="486" cy="163" r="4"/></g></svg>
